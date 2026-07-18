@@ -97,7 +97,7 @@ GoF as well as extended list. We will use the following repos for our study:
 
 - **Problem:** A framework needs to standardize the architectural model for a range of applications, but allow for individual applications to define their own domain objects and provide for their instantiation.
 - **Solution:** Define an interface for creating an object, but let subclasses decide which class to instantiate. Factory Method lets a class defer instantiation to subclasses. Defining a "virtual" constructor. The `new` operator considered harmful.
-- Technically not a GoF pattern — a variation of the GoF Abstract Factory pattern
+- Technically not a GoF pattern — a variation of the GoF **Abstract Factory** pattern
 
 ## Abstract Factory
 
@@ -130,7 +130,7 @@ GoF as well as extended list. We will use the following repos for our study:
 
 - **Problem:** How to resolve incompatible interfaces, or how to provide a stable interface to similar components with different interfaces.
 - **Solution:** Convert the original interface of a component into another interface, through an intermediate adapter object.
-- **Note:** the Adapter pattern is an application of Polymorphism
+- Note: the **Adapter** pattern is an application of **Polymorphism**
 
 ## Bridge Pattern
 
@@ -212,7 +212,7 @@ GoF as well as extended list. We will use the following repos for our study:
 - **Problem:** Define the skeleton of an algorithm in an operation, deferring some steps to client subclasses. Template Method lets subclasses redefine certain steps of an algorithm without changing the algorithm's structure. Base class declares algorithm 'placeholders', and derived classes implement the placeholders.
 - **Solution:** Two different components have significant similarities, but demonstrate no reuse of common interface or implementation. If a change common to both components becomes necessary, duplicate effort must be expended.
 
-## Visitor Pattern
+## Visitor Method Pattern
 
 - **Problem:** Many distinct and unrelated operations need to be performed on node objects in a heterogeneous aggregate structure. You want to avoid "polluting" the node classes with these operations. And, you don't want to have to query the type of each node and cast the pointer to the correct type before performing the desired operation.
 - **Solution:** Represent an operation to be performed on the elements of an object structure. Visitor lets you define a new operation without changing the classes of the elements on which it operates. The classic technique for recovering lost type information. Do the right thing based on the type of two objects. Double dispatch.
